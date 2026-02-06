@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.pagina {
+  padding: 20px;
+}
+
+.bloco {
+  margin-bottom: 20px;
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+.card {
+  padding: 12px;
+  border: 1px solid #999;
+}
+
+.botaoEnviar,
+.botaoNormal {
+  padding: 10px 16px;
+  border: 1px solid #333;
+  background: #eee;
+  cursor: pointer;
+}
+
+.lista {
+  padding-left: 20px;
+}
+
+.toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  padding: 10px 12px;
+  border: 1px solid #333;
+  background: white;
+}
+
+.botaoFechar {
+  margin-left: 10px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
